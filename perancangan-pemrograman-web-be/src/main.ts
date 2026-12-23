@@ -23,6 +23,6 @@ async function bootstrap() {
   app.useGlobalFilters(new HttpExceptionFilter());
 
   // TODO: TP Soal 3 - baca port dari environment variable
-  await app.listen(process.env.PORT ?? 3001);
+  await app.listen(process.env.PORT ?? 3001, '0.0.0.0');
 }
 bootstrap();
